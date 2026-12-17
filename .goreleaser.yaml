@@ -32,8 +32,10 @@ changelog:
 brews:
   - name: awsssologin
     homepage: https://github.com/rgeraskin/awsssologin
-    description: AWS SSO Login Headless Automation
+    description: Headless automation for AWS SSO login
     license: MIT
+    test: |
+      system "#{bin}/awsssologin", "--version"
 
     dependencies:
       - name: awscli

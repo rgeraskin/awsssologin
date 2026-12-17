@@ -28,7 +28,7 @@ jobs:
           # Pinned: our .goreleaser.yaml still uses the deprecated-but-functional
           # `brews` (Formula). Do NOT use "~> v2" / "latest" here — a future
           # release that removes `brews` would break publishing without warning.
-          version: 2.16.0
+          version: 2.20.6
           args: release --clean
         env:
           GITHUB_TOKEN: ${{ secrets.GH_PAT }}
